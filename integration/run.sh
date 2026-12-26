@@ -7,7 +7,7 @@
 #
 # parity ARGS...  — yup-comm must produce byte-identical output to GNU `comm`
 #                   for the same two sorted operand files plus flags.
-set -eu
+set -o errexit -o nounset
 
 fails=0
 
